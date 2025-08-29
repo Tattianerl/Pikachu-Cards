@@ -1,0 +1,152 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #282c34;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* Container geral da página */
+.page-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Título principal */
+.page-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #f5b700;
+}
+header p {
+  font-size: 1rem;
+  color: #ddd;
+}
+
+/* Container de cards + formulário */
+.main-container {
+  display: flex;
+  gap: 40px; 
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Cards */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(100px, 1fr));
+  gap: 25px;
+  font-weight: 800;
+  justify-items: center;
+  padding: 10px;
+}
+
+.pikachu-card {
+  background: #f5f5f5;
+  color: #000;
+  width: 120px;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.pikachu-card:hover { transform: scale(1.1); }
+
+.pikachu-card img { width: 80px; height: auto; }
+
+/* Formulário */
+.form-card {
+  background: rgba(0,0,0,0.75);
+  padding: 20px;
+  border-radius: 16px;
+  width: 300px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+input, button {
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 100%;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+input { color: #000; }
+
+button {
+  background: #ffcb05;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover { background: #f5b700; }
+
+#limpar { background: #ff4b5c; color: #fff; }
+#limpar:hover { background: #b90e2d; }
+
+/* Resultado */
+#resultado {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.nivel-card img { width: 100px; }
+
+/* Tabela de referência XP */
+.xp-reference {
+  margin-top: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 8px;
+  color: #fff;
+}
+
+.xp-reference h3 {
+  margin: 0 0 8px 0;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.xp-reference table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.xp-reference td {
+  padding: 4px 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+}
+
+.xp-reference tr:last-child td {
+  border-bottom: none;
+}
+
+/* Responsividade para mobile */
+@media (max-width: 800px) {
+  .main-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-container {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    width: 100%;
+    padding: 10px;
+  }
+  
+}
