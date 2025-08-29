@@ -21,7 +21,7 @@ Os cards dos Pokémons são exibidos na tela, e ao clicar em um deles, os dados 
 ---
 
 ## 📸 Demonstração
-
+### [Deploy](https://tattianerl.github.io/Pikachu-Cards/)
 ### 🎥 GIF da Interação
 ![Demonstração do Projeto](./src/img/demo.gif)
 
